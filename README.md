@@ -25,6 +25,8 @@ pip install pygame
 
 ** credits & development**:
 
-# core logic and debugging: i wrote the game logic ,tested the code and fixed all bugs myself.
+# core logic and debugging:
+I wrote the game logic ,tested the code and fixed all bugs myself.
 
-# UI: the UI was built with AI assistance under my direction and review to match the game's design.
+# UI:
+The UI was built with AI assistance under my direction and review to match the game's design.
