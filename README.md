@@ -2,7 +2,7 @@ TIC TAC TOE GAME
 
 A simple and interactive implementation of classic Tic Tac Toe game built with Python and Pygame. Designed to be clean and easy to play , this project demonstrates core programing concepts including game state management, win-condition logic,and user interface integration.
 
-#Features:
+# Features:
 
 **Two-Player Mode**: Play locally against your friend on the same device.
 
@@ -22,3 +22,9 @@ A simple and interactive implementation of classic Tic Tac Toe game built with P
 
 ``bash
 pip install pygame
+
+** credits & development**:
+
+# core logic and debugging: i wrote the game logic ,tested the code and fixed all bugs myself.
+
+# UI: the UI was built with AI assistance under my direction and review to match the game's design.
